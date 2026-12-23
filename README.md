@@ -30,7 +30,7 @@ No third-party dependencies. No network access required.
 ## Quick start
 
 ```bash
-cd project32-retail-demand-forecasting
+cd retail-demand-forecasting
 
 # Forecast a series
 python3 -m retail_forecasting forecast --series "10,12,11,13,12,14,13,15" --horizon 7 --method holt
@@ -147,4 +147,4 @@ MIT — see [LICENSE](LICENSE).
 
 ![Retail Demand Forecasting repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=retail-demand-forecasting&theme=tokyonight&hide_border=true)
 
-[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
